@@ -1,0 +1,14 @@
+[
+    {
+        "userId": 1,
+        "id": 1,
+        "title": "My First Post",
+        "body": "This is my first post."
+    },
+    {
+        "userId": 1,
+        "id": 2,
+        "title": "Learning Python",
+        "body": "Python is easy to learn."
+    }
+]
